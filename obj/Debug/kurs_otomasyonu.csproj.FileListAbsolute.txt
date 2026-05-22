@@ -1,0 +1,16 @@
+C:\Users\hp\source\repos\kurs_otomasyonu\kurs_otomasyonu\bin\Debug\kurs_otomasyonu.exe.config
+C:\Users\hp\source\repos\kurs_otomasyonu\kurs_otomasyonu\bin\Debug\kurs_otomasyonu.exe
+C:\Users\hp\source\repos\kurs_otomasyonu\kurs_otomasyonu\bin\Debug\kurs_otomasyonu.pdb
+C:\Users\hp\source\repos\kurs_otomasyonu\kurs_otomasyonu\bin\Debug\EntityFramework.dll
+C:\Users\hp\source\repos\kurs_otomasyonu\kurs_otomasyonu\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\hp\source\repos\kurs_otomasyonu\kurs_otomasyonu\bin\Debug\EntityFramework.xml
+C:\Users\hp\source\repos\kurs_otomasyonu\kurs_otomasyonu\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\hp\source\repos\kurs_otomasyonu\kurs_otomasyonu\obj\Debug\kurs_otomasyonu.csproj.AssemblyReference.cache
+C:\Users\hp\source\repos\kurs_otomasyonu\kurs_otomasyonu\obj\Debug\kurs_otomasyonu.Form1.resources
+C:\Users\hp\source\repos\kurs_otomasyonu\kurs_otomasyonu\obj\Debug\kurs_otomasyonu.Properties.Resources.resources
+C:\Users\hp\source\repos\kurs_otomasyonu\kurs_otomasyonu\obj\Debug\kurs_otomasyonu.csproj.GenerateResource.cache
+C:\Users\hp\source\repos\kurs_otomasyonu\kurs_otomasyonu\obj\Debug\kurs_otomasyonu.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\kurs_otomasyonu\kurs_otomasyonu\obj\Debug\kurs_oto.0E8A3BAF.Up2Date
+C:\Users\hp\source\repos\kurs_otomasyonu\kurs_otomasyonu\obj\Debug\kurs_otomasyonu.exe
+C:\Users\hp\source\repos\kurs_otomasyonu\kurs_otomasyonu\obj\Debug\kurs_otomasyonu.pdb
+C:\Users\hp\source\repos\kurs_otomasyonu\kurs_otomasyonu\obj\Debug\kurs_otomasyonu.exe.config
