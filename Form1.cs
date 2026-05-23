@@ -155,5 +155,12 @@ namespace kurs_otomasyonu
                 MessageBox.Show($"Hata={ex.Message}");
             }
         }
+
+        private void btn_geri_Click(object sender, EventArgs e)
+        {
+             Form_AnaSayfa  ana = new Form_AnaSayfa();
+               ana.Show();
+               this.Close();
+        }
     }
 }

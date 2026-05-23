@@ -34,5 +34,7 @@ namespace kurs_otomasyonu
         [Required]
         [MaxLength(50)]
         public string student_email { get; set; }
+
+        public virtual ICollection<StudentCourse> StudentCourses { get; set; }
     }
 }

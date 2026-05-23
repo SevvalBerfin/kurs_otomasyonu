@@ -44,6 +44,7 @@
             this.label3 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
+            this.btn_geri = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.groupBox1.SuspendLayout();
             this.SuspendLayout();
@@ -198,11 +199,22 @@
             this.label1.TabIndex = 0;
             this.label1.Text = "İsim:";
             // 
+            // btn_geri
+            // 
+            this.btn_geri.Location = new System.Drawing.Point(621, 438);
+            this.btn_geri.Name = "btn_geri";
+            this.btn_geri.Size = new System.Drawing.Size(105, 58);
+            this.btn_geri.TabIndex = 6;
+            this.btn_geri.Text = "Ana Sayfaya Dön";
+            this.btn_geri.UseVisualStyleBackColor = true;
+            this.btn_geri.Click += new System.EventHandler(this.btn_geri_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1035, 508);
+            this.Controls.Add(this.btn_geri);
             this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.btn_sil);
             this.Controls.Add(this.btn_güncelle);
@@ -236,6 +248,7 @@
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Button btn_geri;
     }
 }
 
