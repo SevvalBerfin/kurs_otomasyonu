@@ -19,7 +19,9 @@ namespace kurs_otomasyonu
 
         private void Form_AnaSayfa_Load(object sender, EventArgs e)
         {
+            lbl_tarih.Text = DateTime.Now.ToLongDateString();
 
+            lbl_saat.Text = DateTime.Now.ToString("HH:mm");
         }
 
         private void btn_ogr_Click(object sender, EventArgs e)
@@ -36,6 +38,20 @@ namespace kurs_otomasyonu
             Form_StudentCourse ogrencivekurs = new Form_StudentCourse();
             ogrencivekurs.Show();
             this.Hide();
+        }
+
+        private void btn_kur_Click(object sender, EventArgs e)
+        {
+            Form_Kurs kursislemleri = new Form_Kurs();
+            kursislemleri.Show();
+            this.Hide();
+        }
+
+        private void timer1_Tick(object sender, EventArgs e)
+        {
+            lbl_tarih.Text = DateTime.Now.ToLongDateString();
+
+            lbl_saat.Text = DateTime.Now.ToString("HH:mm");
         }
     }
 }

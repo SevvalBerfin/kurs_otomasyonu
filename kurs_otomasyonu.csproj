@@ -70,6 +70,12 @@
     <Compile Include="Form_AnaSayfa.Designer.cs">
       <DependentUpon>Form_AnaSayfa.cs</DependentUpon>
     </Compile>
+    <Compile Include="Form_Kurs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_Kurs.Designer.cs">
+      <DependentUpon>Form_Kurs.cs</DependentUpon>
+    </Compile>
     <Compile Include="Form_StudentCourse.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -87,6 +93,9 @@
     <EmbeddedResource Include="Form_AnaSayfa.resx">
       <DependentUpon>Form_AnaSayfa.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Form_Kurs.resx">
+      <DependentUpon>Form_Kurs.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Form_StudentCourse.resx">
       <DependentUpon>Form_StudentCourse.cs</DependentUpon>
     </EmbeddedResource>
@@ -98,6 +107,7 @@
     <Compile Include="Properties\Resources.Designer.cs">
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
     </Compile>
     <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
@@ -112,6 +122,27 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Classroom Environment Wall Blue Background, Classroom Environment, Wall Blue, Classroom Background Image And Wallpaper for Free Download.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\when ur in a classroom and u start to cry.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ChatGPT Image 26 May 2026 19_42_50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ChatGPT Image 26 May 2026 19_59_14.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %281%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ChatGPT Image 27 May 2026 19_23_18.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">

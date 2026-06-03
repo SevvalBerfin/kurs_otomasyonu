@@ -2,13 +2,14 @@
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Data.Entity;
 using System.Drawing;
 using System.Linq;
+using System.Reflection.Emit;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Xml.Linq;
-using System.Data.Entity;
 
 
 
@@ -92,7 +93,7 @@ namespace kurs_otomasyonu
 
                 cmb_kurs.DisplayMember = "CourseInfo";
                 cmb_kurs.ValueMember = "course_ıd";
-                btn_list.PerformClick();
+                
                                               
                       
 
@@ -169,6 +170,142 @@ namespace kurs_otomasyonu
             {
                 MessageBox.Show($"Hata = {ex.Message}");
             }
+
+        }
+
+        private void rd_1_CheckedChanged(object sender, EventArgs e)
+        {
+            try
+            {
+
+              
+                if (rd_1.Checked)
+                {
+                    
+                    int maxKurs = db.StudentCourses
+                        .GroupBy(sc => sc.Student.student_ıd)
+                        .Select(g => g.Count())
+                        .DefaultIfEmpty(0)
+                        .Max();
+
+                    var enFazlaAlanlar = db.StudentCourses
+                        .GroupBy(sc => new
+                        {
+                            sc.Student.student_ıd,
+                            sc.Student.student_name,
+                            sc.Student.student_surname
+                        })
+                        .Select(g => new
+                        {
+                            FullName = g.Key.student_name + " " + g.Key.student_surname,
+                            KursSayisi = g.Count()
+                        })
+                        .Where(x => x.KursSayisi == maxKurs)
+                        .ToList();
+
+                    
+                    if (enFazlaAlanlar.Any())
+                    {
+                        string sonuc = string.Join("\n", enFazlaAlanlar.Select(x => $"{x.FullName}  {x.KursSayisi} farklı dersten kurs almış."));
+                        lbl_1.Text = sonuc;
+                    }
+                    else
+                    {
+                        lbl_1.Text = "Kayıt bulunamadı.";
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Hata: {ex.Message}");
+            }
+        }
+
+
+
+
+
+
+    
+            
+
+          private void rd_2_CheckedChanged(object sender, EventArgs e)
+           {
+            try
+            {
+                var maxHourStudent = db.StudentCourses
+               .GroupBy(sc => new
+               {
+                   sc.Student.student_ıd,
+                   sc.Student.student_name,
+                   sc.Student.student_surname
+               })
+                .Select(g => new
+                {
+                    AdSoyad = g.Key.student_name + " " + g.Key.student_surname,
+                    ToplamSaat = g.Sum(x => x.Course.course_hour)
+                })
+                .OrderByDescending(x => x.ToplamSaat)
+               .FirstOrDefault();
+
+                lbl_2.Text = $"{maxHourStudent.AdSoyad} toplam {maxHourStudent.ToplamSaat} saat kurs almış.";
+            }
+            catch (Exception ex)
+            {
+
+                MessageBox.Show($"Hata={ex.Message}");
+            }
+        }
+
+        private void rdb_3_CheckedChanged(object sender, EventArgs e)
+        {
+            
+            try
+            {
+                
+                var maxOgrenciSayisi = db.StudentCourses
+                    .GroupBy(sc => sc.Course.course_name)
+                    .Select(g => g.Count())
+                    .DefaultIfEmpty(0)
+                    .Max();
+
+                if (maxOgrenciSayisi == 0)
+                {
+                    lbl_3.Text = "Henüz kurs seçimi yapılmamış.";
+                    return;
+                }
+
+                
+                var populerKurslar = db.StudentCourses
+                    .GroupBy(sc => sc.Course.course_name)
+                    .Select(g => new
+                    {
+                        KursAdi = g.Key,
+                        OgrenciSayisi = g.Count()
+                    })
+                    .Where(x => x.OgrenciSayisi == maxOgrenciSayisi)
+                    .ToList();
+
+                
+                if (populerKurslar.Count == 1)
+                {
+                    var tekKurs = populerKurslar.First();
+                    lbl_3.Text = $"En fazla {tekKurs.KursAdi} kursu seçilmiş. {tekKurs.OgrenciSayisi} öğrenci seçmiş.";
+                }
+                else
+                {
+                    var kursIsimleri = string.Join(", ", populerKurslar.Select(k => k.KursAdi));
+                    lbl_3.Text = $"En fazla seçilen kurslar: {kursIsimleri} ({maxOgrenciSayisi} kez seçilmişler)";
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Hata={ex.Message}");
+            }
+        }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
 
         }
     }

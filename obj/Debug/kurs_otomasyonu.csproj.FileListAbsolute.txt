@@ -16,3 +16,4 @@ C:\Users\hp\source\repos\kurs_otomasyonu\kurs_otomasyonu\obj\Debug\kurs_otomasyo
 C:\Users\hp\source\repos\kurs_otomasyonu\kurs_otomasyonu\obj\Debug\kurs_otomasyonu.exe.config
 C:\Users\hp\source\repos\kurs_otomasyonu\kurs_otomasyonu\obj\Debug\kurs_otomasyonu.Form_AnaSayfa.resources
 C:\Users\hp\source\repos\kurs_otomasyonu\kurs_otomasyonu\obj\Debug\kurs_otomasyonu.Form_StudentCourse.resources
+C:\Users\hp\source\repos\kurs_otomasyonu\kurs_otomasyonu\obj\Debug\kurs_otomasyonu.Form_Kurs.resources
